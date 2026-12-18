@@ -1,4 +1,4 @@
-VELKAR INDUSTRIES — MINING TRACKER v0.3 (GitHub Pages PWA)
+VELKAR INDUSTRIES — MINING TRACKER v0.4 (GitHub Pages PWA)
 
 DEPLOY ON GITHUB
 1. Create a repository named velkar-mining-tracker on GitHub (public if you use GitHub Free).
@@ -26,3 +26,8 @@ Backup regularly; removing site data, changing domain/browser/profile or uninsta
 may remove local records. The app does not synchronize between devices.
 
 No backend, Cloudflare Worker, account system, external dependencies or build step.
+
+EXPORTS
+Dashboard > Export survey PDF: paginated report with totals and individual locations.
+Dashboard > Export resource PNG: resource totals only, no individual location names or glyphs.
+Both exports are generated locally. PDF pages are rendered images (text is not selectable).

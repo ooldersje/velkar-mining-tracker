@@ -2,7 +2,7 @@
 // Scope-specific cache names prevent interference with other GitHub Pages apps.
 const SCOPE = self.registration.scope;
 const PREFIX = 'velkar-mining:' + SCOPE + ':';
-const CACHE = PREFIX + '0.3.0';
+const CACHE = PREFIX + '0.4.0';
 const ROOT = new URL('./', SCOPE).href;
 const INDEX = new URL('./index.html', SCOPE).href;
 const ASSETS = ['./manifest.webmanifest', './icon-192.png', './icon-512.png'].map(p=>new URL(p,SCOPE).href);
